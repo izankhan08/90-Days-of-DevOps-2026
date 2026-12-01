@@ -1,2 +1,76 @@
-# 90-Days-of-DevOps-2026
-My 90-day DevOps and Cloud Engineering journey with daily hands-on challenges, technical documentation and practical projects.
+# 🚀 90 Days of DevOps – 2026
+
+## About This Repository
+
+This repository documents my 90-day journey of learning DevOps
+and Cloud Engineering through hands-on challenges, practical
+projects, technical documentation and continuous learning.
+
+## About Me
+
+I am an Information Technology graduate with 1+ year of
+professional experience as a Junior Developer.
+
+I am currently working towards transitioning into DevOps
+and Cloud Engineering.
+
+## Challenge Duration
+
+- Start Date: 1 December 2026
+- End Date: 28 February 2027
+- Challenge: 90 Days of DevOps
+- Community: TrainWithShubham
+
+## Learning Objectives
+
+- Strengthen Linux and networking fundamentals.
+- Build and manage AWS cloud infrastructure.
+- Learn containerization using Docker.
+- Deploy and manage applications using Kubernetes.
+- Build automated CI/CD pipelines.
+- Implement Infrastructure as Code.
+- Learn monitoring, logging and troubleshooting.
+- Build real-world DevOps projects.
+
+## Technologies I Plan to Learn
+
+| Category | Technologies |
+|----------|-------------|
+| Operating System | Linux |
+| Version Control | Git, GitHub |
+| Cloud | AWS |
+| Scripting | Bash, Python |
+| Containerization | Docker |
+| Orchestration | Kubernetes |
+| CI/CD | Jenkins, GitHub Actions |
+| Infrastructure as Code | Terraform |
+| Configuration Management | Ansible |
+| Monitoring | Prometheus, Grafana |
+
+## Daily Progress
+
+| Day | Topic | Status |
+|-----|-------|--------|
+| Day 01 | Introduction to DevOps and Cloud | Completed |
+
+## My Commitment
+
+I will focus on practical learning, consistency,
+documentation and problem-solving throughout this journey.
+
+My goal is to become a job-ready DevOps and Cloud Engineer.
+
+## Acknowledgements
+
+Thanks to TrainWithShubham and the DevOps community
+for the 90 Days of DevOps challenge.
+
+## Connect With Me
+
+- GitHub: [izankhan08](https://github.com/izankhan08)
+
+---
+
+**Learn. Practise. Build. Repeat.**
+
+#90DaysOfDevOps #DevOpsKaJosh #TrainWithShubham
