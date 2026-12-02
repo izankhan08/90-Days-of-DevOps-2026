@@ -51,7 +51,8 @@ and Cloud Engineering.
 
 | Day | Topic | Status |
 |-----|-------|--------|
-| Day 01 | Introduction to DevOps and Cloud | Completed |
+| Day 01 | Introduction to DevOps and Cloud          | Completed |
+| Day 02 | Linux Architecture, Processes and systemd | Completed |
 
 ## My Commitment
 
