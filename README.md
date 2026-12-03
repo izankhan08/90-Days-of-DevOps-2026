@@ -53,6 +53,7 @@ and Cloud Engineering.
 |-----|-------|--------|
 | Day 01 | Introduction to DevOps and Cloud          | Completed |
 | Day 02 | Linux Architecture, Processes and systemd | Completed |
+| Day 03 | Linux Commands Practice                   | Completed |
 
 ## My Commitment
 
