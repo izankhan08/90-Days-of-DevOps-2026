@@ -56,6 +56,7 @@ and Cloud Engineering.
 | Day 03 | Linux Commands Practice                            | Completed |
 | Day 04 | Linux Practice: Processes and Services             | Completed |
 | Day 05 | Linux Troubleshooting Drill: CPU, Memory, and Logs | Completed |
+| Day 06 | Linux Fundamentals: Read and Write Text Files      | Completed |
 
 ## My Commitment
 
