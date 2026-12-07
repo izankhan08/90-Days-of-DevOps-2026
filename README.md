@@ -51,12 +51,13 @@ and Cloud Engineering.
 
 | Day | Topic | Status |
 |-----|-------|--------|
-| Day 01 | Introduction to DevOps and Cloud                   | Completed |
-| Day 02 | Linux Architecture, Processes and systemd          | Completed |
-| Day 03 | Linux Commands Practice                            | Completed |
-| Day 04 | Linux Practice: Processes and Services             | Completed |
-| Day 05 | Linux Troubleshooting Drill: CPU, Memory, and Logs | Completed |
-| Day 06 | Linux Fundamentals: Read and Write Text Files      | Completed |
+| Day 01 | Introduction to DevOps and Cloud                      | Completed |
+| Day 02 | Linux Architecture, Processes and systemd             | Completed |
+| Day 03 | Linux Commands Practice                               | Completed |
+| Day 04 | Linux Practice: Processes and Services                | Completed |
+| Day 05 | Linux Troubleshooting Drill: CPU, Memory, and Logs    | Completed |
+| Day 06 | Linux Fundamentals: Read and Write Text Files         | Completed |
+| Day 07 | Linux File System Hierarchy & Scenario-Based Practice | Completed |
 
 ## My Commitment
 
