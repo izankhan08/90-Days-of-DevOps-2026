@@ -58,6 +58,7 @@ and Cloud Engineering.
 | Day 05 | Linux Troubleshooting Drill: CPU, Memory, and Logs    | Completed |
 | Day 06 | Linux Fundamentals: Read and Write Text Files         | Completed |
 | Day 07 | Linux File System Hierarchy & Scenario-Based Practice | Completed |
+| Day 08 | Cloud Server Setup: Docker, Nginx & Web Deployment    | Completed |
 
 ## My Commitment
 
