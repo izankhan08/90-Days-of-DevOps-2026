@@ -59,6 +59,7 @@ and Cloud Engineering.
 | Day 06 | Linux Fundamentals: Read and Write Text Files         | Completed |
 | Day 07 | Linux File System Hierarchy & Scenario-Based Practice | Completed |
 | Day 08 | Cloud Server Setup: Docker, Nginx & Web Deployment    | Completed |
+| Day 09 | Linux User & Group Management Challenge               | Completed |
 
 ## My Commitment
 
