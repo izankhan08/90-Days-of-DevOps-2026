@@ -61,6 +61,7 @@ and Cloud Engineering.
 | Day 08 | Cloud Server Setup: Docker, Nginx & Web Deployment    | Completed |
 | Day 09 | Linux User & Group Management Challenge               | Completed |
 | Day 10 | File Permissions & File Operations Challenge          | Completed |
+| Day 11 | File Ownership Challenge (chown & chgrp)              | Completed |
 
 
 
