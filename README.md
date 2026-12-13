@@ -63,6 +63,7 @@ and Cloud Engineering.
 | Day 10 | File Permissions & File Operations Challenge          | Completed |
 | Day 11 | File Ownership Challenge (chown & chgrp)              | Completed |
 | Day 12 | Breather & Revision (Days 01–11)                      | Completed |
+| Day 13 | Linux Volume Management (LVM)                         | Completed |
 
 
 
