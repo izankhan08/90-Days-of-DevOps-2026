@@ -65,6 +65,7 @@ and Cloud Engineering.
 | Day 12 | Breather & Revision (Days 01–11)                      | Completed |
 | Day 13 | Linux Volume Management (LVM)                         | Completed |
 | Day 14 | Networking Fundamentals & Hands-on Checks             | Completed |
+| Day 15 | Networking Concepts: DNS, IP, Subnets & Ports         | Completed |
 
 
 
