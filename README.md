@@ -68,7 +68,7 @@ and Cloud Engineering.
 | Day 15 | Networking Concepts: DNS, IP, Subnets & Ports         | Completed |
 | Day 16 | Shell Scripting Basics                                | Completed |
 | Day 17 | Shell Scripting: Loops, Arguments & Error Handling    | Completed |
-
+| Day 18 | Shell Scripting: Functions & Intermediate Concepts    | Completed |
 
 
 ## My Commitment
