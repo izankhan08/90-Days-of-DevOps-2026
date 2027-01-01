@@ -51,25 +51,26 @@ and Cloud Engineering.
 
 | Day | Topic | Status |
 |-----|-------|--------|
-| Day 01 | Introduction to DevOps and Cloud                        | Completed |
-| Day 02 | Linux Architecture, Processes and systemd               | Completed |
-| Day 03 | Linux Commands Practice                                 | Completed |
-| Day 04 | Linux Practice: Processes and Services                  | Completed |
-| Day 05 | Linux Troubleshooting Drill: CPU, Memory, and Logs      | Completed |
-| Day 06 | Linux Fundamentals: Read and Write Text Files           | Completed |
-| Day 07 | Linux File System Hierarchy & Scenario-Based Practice   | Completed |
-| Day 08 | Cloud Server Setup: Docker, Nginx & Web Deployment      | Completed |
-| Day 09 | Linux User & Group Management Challenge                 | Completed |
-| Day 10 | File Permissions & File Operations Challenge            | Completed |
-| Day 11 | File Ownership Challenge (chown & chgrp)                | Completed |
-| Day 12 | Breather & Revision (Days 01–11)                        | Completed |
-| Day 13 | Linux Volume Management (LVM)                           | Completed |
-| Day 14 | Networking Fundamentals & Hands-on Checks               | Completed |
-| Day 15 | Networking Concepts: DNS, IP, Subnets & Ports           | Completed |
-| Day 16 | Shell Scripting Basics                                  | Completed |
-| Day 17 | Shell Scripting: Loops, Arguments & Error Handling      | Completed |
-| Day 18 | Shell Scripting: Functions & Intermediate Concepts      | Completed |
-| Day 19 | Shell Scripting Project: Log Rotation, Backup & Crontab | Completed |
+| Day 01 | Introduction to DevOps and Cloud                            | Completed |
+| Day 02 | Linux Architecture, Processes and systemd                   | Completed |
+| Day 03 | Linux Commands Practice                                     | Completed |
+| Day 04 | Linux Practice: Processes and Services                      | Completed |
+| Day 05 | Linux Troubleshooting Drill: CPU, Memory, and Logs          | Completed |
+| Day 06 | Linux Fundamentals: Read and Write Text Files               | Completed |
+| Day 07 | Linux File System Hierarchy & Scenario-Based Practice       | Completed |
+| Day 08 | Cloud Server Setup: Docker, Nginx & Web Deployment          | Completed |
+| Day 09 | Linux User & Group Management Challenge                     | Completed |
+| Day 10 | File Permissions & File Operations Challenge                | Completed |
+| Day 11 | File Ownership Challenge (chown & chgrp)                    | Completed |
+| Day 12 | Breather & Revision (Days 01–11)                            | Completed |
+| Day 13 | Linux Volume Management (LVM)                               | Completed |
+| Day 14 | Networking Fundamentals & Hands-on Checks                   | Completed |
+| Day 15 | Networking Concepts: DNS, IP, Subnets & Ports               | Completed |
+| Day 16 | Shell Scripting Basics                                      | Completed |
+| Day 17 | Shell Scripting: Loops, Arguments & Error Handling          | Completed |
+| Day 18 | Shell Scripting: Functions & Intermediate Concepts          | Completed |
+| Day 19 | Shell Scripting Project: Log Rotation, Backup & Crontab     | Completed |
+| Day 20 | Bash Scripting Challenge: Log Analyzer and Report Generator | Completed |
 
 ## My Commitment
 
