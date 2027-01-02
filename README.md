@@ -71,6 +71,9 @@ and Cloud Engineering.
 | Day 18 | Shell Scripting: Functions & Intermediate Concepts          | Completed |
 | Day 19 | Shell Scripting Project: Log Rotation, Backup & Crontab     | Completed |
 | Day 20 | Bash Scripting Challenge: Log Analyzer and Report Generator | Completed |
+| Day 21 | Shell Scripting Cheat Sheet                                 | Completed |
+
+
 
 ## My Commitment
 
